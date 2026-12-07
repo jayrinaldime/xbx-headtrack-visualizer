@@ -1,0 +1,25 @@
+name: Build & Test (macOS arm64)
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install libusb
+        run: brew install libusb
+
+      - name: Build native driver dylibs
+        run: make drivers
+
+      - name: Run Python 6DoF & curves unit tests
+        run: make test
