@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "units": {
+    "length": "mm",
+    "angle": "deg",
+    "image": "px"
+  },
+  "cameras": {
+    "trackir5_rev1_rev2": {
+      "usb_pids": [
+        "0x0157",
+        "0x0158"
+      ],
+      "sensor_width_px": 640,
+      "sensor_height_px": 480,
+      "principal_x_px": 320.0,
+      "principal_y_px": 240.0,
+      "imager_width_mm": 3.84,
+      "imager_height_mm": 2.88,
+      "focal_length_mm": 3.99,
+      "fx_px": 665.0,
+      "fy_px": 665.0,
+      "hfov_deg": 51.39,
+      "vfov_deg": 39.69,
+      "frame_rate_hz": 120,
+      "distortion": {
+        "model": "pinhole",
+        "k1": 0.0,
+        "k2": 0.0,
+        "p1": 0.0,
+        "p2": 0.0
+      }
+    },
+    "trackir5_rev3": {
+      "usb_pids": [
+        "0x0159"
+      ],
+      "sensor_width_px": 640,
+      "sensor_height_px": 480,
+      "principal_x_px": 320.0,
+      "principal_y_px": 240.0,
+      "imager_width_mm": 1.92,
+      "imager_height_mm": 1.44,
+      "focal_length_mm": 1.67,
+      "fx_px": 556.6667,
+      "fy_px": 556.6667,
+      "hfov_deg": 59.78,
+      "vfov_deg": 46.63,
+      "frame_rate_hz": 120,
+      "distortion": {
+        "model": "pinhole",
+        "k1": 0.0,
+        "k2": 0.0,
+        "p1": 0.0,
+        "p2": 0.0
+      }
+    }
+  },
+  "clips": {
+    "trackclip_passive": {
+      "description": "Standard 3-reflector passive TrackClip (cap brim attachment)",
+      "pairwise_distances_mm": {
+        "top_to_left": 116.052,
+        "top_to_right": 116.052,
+        "left_to_right": 69.621
+      },
+      "local_points_mm": {
+        "top": [
+          0.0,
+          110.7082,
+          0.0
+        ],
+        "left": [
+          -34.8105,
+          0.0,
+          0.0
+        ],
+        "right": [
+          34.8105,
+          0.0,
+          0.0
+        ]
+      },
+      "default_pivot_offset_mm": {
+        "x": 0.0,
+        "y": -120.0,
+        "z": 160.0
+      }
+    },
+    "trackclip_pro": {
+      "description": "Active 3-LED TrackClip PRO (left-side headset attachment)",
+      "pairwise_distances_mm": {
+        "top_to_mid": 49.961,
+        "top_to_bottom": 112.014,
+        "mid_to_bottom": 94.539
+      },
+      "default_pivot_offset_mm": {
+        "x": 130.0,
+        "y": 0.0,
+        "z": 50.0
+      }
+    }
+  },
+  "status_leds": {
+    "enabled": true,
+    "brightness": 0,
+    "partial_occlusion_style": "red_yellow"
+  },
+  "hardware_settings": {
+    "ir_threshold": 150,
+    "cmos_exposure": 479,
+    "ir_led_intensity": 10,
+    "camera_mount_pitch_deg": 0.0,
+    "enable_smoothing": true,
+    "flip_x": false,
+    "flip_y": false,
+    "reacquire_confirm_sec": 3.0,
+    "rotation_only_3dof": false
+  }
+}

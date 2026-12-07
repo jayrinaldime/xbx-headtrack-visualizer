@@ -1,0 +1,6 @@
+[submodule "deps/xbx-driver-macos"]
+	path = deps/xbx-driver-macos
+	url = https://github.com/jayrinaldime/xbx-driver-macos.git
+[submodule "deps/trackir5-driver-macos"]
+	path = deps/trackir5-driver-macos
+	url = https://github.com/jayrinaldime/trackir5-driver-macos.git

@@ -1,0 +1,144 @@
+{
+  "schema_version": 2,
+  "name": "xplane12_desk",
+  "description": "X-Plane 12 desk cockpit profile (steady center deadzone for clicking switches, smooth wing checks)",
+  "game": "X-Plane 12 (Desk Monitor)",
+  "axes": {
+    "yaw": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 1.5,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          16.0
+        ],
+        [
+          22.0,
+          58.0
+        ],
+        [
+          35.0,
+          130.0
+        ],
+        [
+          45.0,
+          170.0
+        ]
+      ],
+      "min_out": -175.0,
+      "max_out": 175.0
+    },
+    "pitch": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 1.5,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          14.0
+        ],
+        [
+          22.0,
+          42.0
+        ],
+        [
+          35.0,
+          78.0
+        ]
+      ],
+      "min_out": -60.0,
+      "max_out": 80.0
+    },
+    "roll": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 2.0,
+      "scale": 0.8,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          20.0
+        ]
+      ],
+      "min_out": -30.0,
+      "max_out": 30.0
+    },
+    "x": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 4.0,
+      "scale": 1.3,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          140.0
+        ]
+      ],
+      "min_out": -220.0,
+      "max_out": 220.0
+    },
+    "y": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 4.0,
+      "scale": 1.2,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          115.0
+        ]
+      ],
+      "min_out": -150.0,
+      "max_out": 160.0
+    },
+    "z": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 5.0,
+      "scale": 1.4,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          140.0,
+          175.0
+        ]
+      ],
+      "min_out": -240.0,
+      "max_out": 120.0
+    }
+  },
+  "smoothing": {
+    "rot_min_cutoff_hz": 1.0,
+    "rot_beta": 0.08,
+    "rot_d_cutoff_hz": 1.0,
+    "pos_min_cutoff_hz": 1.3,
+    "pos_beta": 0.03,
+    "pos_d_cutoff_hz": 1.0
+  }
+}

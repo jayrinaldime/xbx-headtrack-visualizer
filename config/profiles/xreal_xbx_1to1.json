@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "name": "xreal_xbx_1to1",
+  "description": "Close to 1:1 head-locked response tuned for XREAL xbx AR glasses (low fatigue, subtle roll)",
+  "game": "X-Plane 12 (XREAL xbx)",
+  "axes": {
+    "yaw": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 0.5,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          20.0
+        ],
+        [
+          45.0,
+          50.0
+        ],
+        [
+          70.0,
+          95.0
+        ]
+      ],
+      "min_out": -170.0,
+      "max_out": 170.0
+    },
+    "pitch": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 0.5,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          20.0
+        ],
+        [
+          40.0,
+          45.0
+        ]
+      ],
+      "min_out": -65.0,
+      "max_out": 75.0
+    },
+    "roll": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 1.5,
+      "scale": 0.5,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0
+        ]
+      ],
+      "min_out": -25.0,
+      "max_out": 25.0
+    },
+    "x": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 2.0,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          150.0,
+          150.0
+        ]
+      ],
+      "min_out": -220.0,
+      "max_out": 220.0
+    },
+    "y": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 2.0,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          120.0
+        ]
+      ],
+      "min_out": -150.0,
+      "max_out": 150.0
+    },
+    "z": {
+      "enabled": true,
+      "invert": false,
+      "deadzone": 3.0,
+      "scale": 1.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          200.0,
+          200.0
+        ]
+      ],
+      "min_out": -220.0,
+      "max_out": 150.0
+    }
+  },
+  "smoothing": {
+    "rot_min_cutoff_hz": 1.2,
+    "rot_beta": 0.08,
+    "rot_d_cutoff_hz": 1.0,
+    "pos_min_cutoff_hz": 1.5,
+    "pos_beta": 0.03,
+    "pos_d_cutoff_hz": 1.0
+  }
+}
